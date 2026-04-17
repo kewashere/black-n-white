@@ -3,6 +3,7 @@ BNW (Black n White), sade, modern ve tipografi odaklı bir WordPress tema çalı
 
 
 🚀 Özellikler
+
 Minimal ve modern tasarım
 Siyah & beyaz odaklı güçlü görsel dil
 Tam ekran menü (hamburger menu)
@@ -14,6 +15,7 @@ Tipografi odaklı içerik sunumu
 
 
 🧩 Sayfalar
+
 Ana Sayfa (Hero + içerik alanı)
 Hakkımda (About)
 Hizmetler
@@ -26,6 +28,7 @@ Tema, özel sayfa şablonları ile çalışacak şekilde yapılandırılmıştı
 
 
 🎯 Amaç
+
 Bu tema, temiz bir kullanıcı deneyimi sunarken aynı zamanda güçlü bir görsel kimlik oluşturmayı hedefler. Gereksiz karmaşadan uzak, doğrudan içeriğe odaklanan bir yapı sunar.
 
 📌 Not

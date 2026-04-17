@@ -33,6 +33,7 @@ Bu tema, temiz bir kullanıcı deneyimi sunarken aynı zamanda güçlü bir gör
 
 📌 Not
 
+https://emircandumoglu.com/bnw/ -- demo link.
 Bu tema geliştirme aşamasındadır. Yeni özellikler ve iyileştirmeler zamanla eklenecektir.
 
 👤 Geliştirici
